@@ -11,3 +11,8 @@ node_modules/
 # Allure Reports
 /allure-results/
 /allure-report/
+
+# Local environment files (contain credentials)
+.env
+.env.*
+!.env.example
